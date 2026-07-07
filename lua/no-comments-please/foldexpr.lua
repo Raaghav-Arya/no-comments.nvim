@@ -83,7 +83,7 @@ function M.activate(bufnr, ranges)
     -- Save original foldexpr if not already saved
     -- Don't save if it's already our hybrid foldexpr
     if not M._original_foldexpr[bufnr] then
-        if not current_foldexpr:match("comment%-fold") then
+        if not current_foldexpr:match("no%-comments%-please") then
             M._original_foldexpr[bufnr] = current_foldexpr
         end
     end
