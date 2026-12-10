@@ -1,4 +1,4 @@
-# no-comments-please.nvim
+# no-comments.nvim
 
 A Neovim plugin for folding comments using treesitter detection, while preserving LSP folding functionality.
 
@@ -25,7 +25,7 @@ A Neovim plugin for folding comments using treesitter detection, while preservin
 
 ```lua
 {
-    "Raaghav-Arya/no-comments-please.nvim",
+    "Raaghav-Arya/no-comments.nvim",
     opts = {},
     keys = {
         { "zh", "<cmd>CommentFoldToggle<cr>", desc = "Toggle comment folding" },
@@ -37,7 +37,7 @@ A Neovim plugin for folding comments using treesitter detection, while preservin
 
 ```lua
 use {
-    "Raaghav-Arya/no-comments-please.nvim",
+    "Raaghav-Arya/no-comments.nvim",
     config = function()
         require("no-comments-please").setup()
     end
@@ -47,7 +47,7 @@ use {
 ### Using [vim-plug](https://github.com/junegunn/vim-plug)
 
 ```vim
-Plug 'Raaghav-Arya/no-comments-please.nvim'
+Plug 'Raaghav-Arya/no-comments.nvim'
 ```
 
 Then in your `init.lua`:
@@ -99,7 +99,7 @@ require("no-comments-please").setup({
 #### Default Configuration
 ```lua
 {
-    "Raaghav-Arya/no-comments-please.nvim",
+    "Raaghav-Arya/no-comments.nvim",
     opts = {
         merge_consecutive = true,
         include_blank_after = false,
@@ -114,7 +114,7 @@ require("no-comments-please").setup({
 #### Merge Comments Across Blank Lines
 ```lua
 {
-    "Raaghav-Arya/no-comments-please.nvim",
+    "Raaghav-Arya/no-comments.nvim",
     opts = {
         merge_consecutive = true,
         include_blank_after = true,  -- Merge comments separated by blank lines
@@ -125,7 +125,7 @@ require("no-comments-please").setup({
 #### No Merging
 ```lua
 {
-    "Raaghav-Arya/no-comments-please.nvim",
+    "Raaghav-Arya/no-comments.nvim",
     opts = {
         merge_consecutive = false,  -- Each comment block gets its own fold
     },
@@ -135,7 +135,7 @@ require("no-comments-please").setup({
 #### Custom Default Foldexpr
 ```lua
 {
-    "Raaghav-Arya/no-comments-please.nvim",
+    "Raaghav-Arya/no-comments.nvim",
     opts = {
         -- Use treesitter foldexpr as fallback instead of LSP
         default_foldexpr = "v:lua.vim.treesitter.foldexpr()",
@@ -146,7 +146,7 @@ require("no-comments-please").setup({
 #### Custom or Disabled Keybindings
 ```lua
 {
-    "Raaghav-Arya/no-comments-please.nvim",
+    "Raaghav-Arya/no-comments.nvim",
     opts = {
         keybinds = {
             restore_foldexpr = "<leader>fu",  -- Use custom keybind
